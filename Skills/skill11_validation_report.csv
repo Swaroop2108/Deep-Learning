@@ -1,0 +1,10 @@
+Parameter,Result
+Model,YOLOv8n
+Export Format,ONNX
+Input Shape,1 x 3 x 640 x 640
+Input Data Type,Float32
+ONNX Opset,17
+Graph Nodes,263
+Unique Operators,17
+ONNX Graph Validation,PASSED
+ONNX Runtime Inference,SUCCESSFUL
